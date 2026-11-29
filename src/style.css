@@ -57,7 +57,11 @@ h1 span { color: #287b68; }
 .form-footer p { max-width: 220px; margin: 0; color: #89918b; font-size: 10px; line-height: 1.6; }
 .form-footer a { color: #58635c; }
 .submit-button { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 25px; padding: 0 17px; border: 0; border-radius: 4px; background: #287b68; color: #fff; font-size: 12px; font-weight: 650; cursor: pointer; transition: background 150ms, transform 150ms; }
-.submit-button:hover { background: #206653; transform: translateY(-1px); }
+.submit-button:hover:not(:disabled) { background: #206653; transform: translateY(-1px); }
+.submit-button:disabled { cursor: wait; opacity: 0.7; }
+.field [aria-invalid="true"] { border-color: #b34d32; }
+.field-error, .form-error { color: #a7442d; font-size: 12px; font-weight: 400; line-height: 1.5; }
+.form-error { margin: 0 0 20px; }
 .submit-button:focus-visible, .text-button:focus-visible { outline: 3px solid #e17049; outline-offset: 3px; }
 .page-footer { min-height: 56px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #dfe2dc; color: #89918b; font-size: 10px; }
 .success-state { min-height: 420px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
